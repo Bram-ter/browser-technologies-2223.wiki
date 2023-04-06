@@ -34,54 +34,54 @@ Het formulier dat ik heb gemaakt moest voldoen aan een aantal criteria en zo goe
 
 #### Chrome
 
-![Chrome test 1](wiki/./-images/chrome1.png)
-![Chrome test 2](wiki/./-images/chrome2.png)
-![Chrome test 3](wiki/./-images/chrome3.png)
-![Chrome test 4](wiki/./-images/chrome4.png)
-![Chrome test 5](wiki/./-images/chrome5.png)
+![Chrome test 1](wiki/./images/chrome1.png)
+![Chrome test 2](wiki/./images/chrome2.png)
+![Chrome test 3](wiki/./images/chrome3.png)
+![Chrome test 4](wiki/./images/chrome4.png)
+![Chrome test 5](wiki/./images/chrome5.png)
 
 #### Safari
 
-![Safari test 1](wiki/./-images/safari1.png)
-![Safari test 2](wiki/./-images/safari2.png)
-![Safari test 3](wiki/./-images/safari3.png)
-![Safari test 4](wiki/./-images/safari4.png)
-![Safari test 5](wiki/./-images/safari5.png)
+![Safari test 1](wiki/./images/safari1.png)
+![Safari test 2](wiki/./images/safari2.png)
+![Safari test 3](wiki/./images/safari3.png)
+![Safari test 4](wiki/./images/safari4.png)
+![Safari test 5](wiki/./images/safari5.png)
 
 #### Firefox
 
-![Firefox test 1](wiki/./-images/firefox1.png)
-![Firefox test 2](wiki/./-images/firefox2.png)
-![Firefox test 3](wiki/./-images/firefox3.png)
-![Firefox test 4](wiki/./-images/firefox4.png)
-![Firefox test 5](wiki/./-images/firefox5.png)
+![Firefox test 1](wiki/./images/firefox1.png)
+![Firefox test 2](wiki/./images/firefox2.png)
+![Firefox test 3](wiki/./images/firefox3.png)
+![Firefox test 4](wiki/./images/firefox4.png)
+![Firefox test 5](wiki/./images/firefox5.png)
 
 #### iOS
 
-![ios test 1](wiki/./-images/ios1.jpeg)
-![ios test 2](wiki/./-images/ios2.jpeg)
-![ios test 3](wiki/./-images/ios3.jpeg)
-![ios test 4](wiki/./-images/ios4.jpeg)
-![ios test 5](wiki/./-images/ios5.jpeg)
+![ios test 1](wiki/./images/ios1.jpeg)
+![ios test 2](wiki/./images/ios2.jpeg)
+![ios test 3](wiki/./images/ios3.jpeg)
+![ios test 4](wiki/./images/ios4.jpeg)
+![ios test 5](wiki/./images/ios5.jpeg)
 
 #### Android
 
-![android test 1](wiki/./-images/android1.jpeg)
-![android test 2](wiki/./-images/android2.jpeg)
-![android test 3](wiki/./-images/android3.jpeg)
-![android test 4](wiki/./-images/android4.jpeg)
-![android test 5](wiki/./-images/android5.jpeg)
+![android test 1](wiki/./images/android1.jpeg)
+![android test 2](wiki/./images/android2.jpeg)
+![android test 3](wiki/./images/android3.jpeg)
+![android test 4](wiki/./images/android4.jpeg)
+![android test 5](wiki/./images/android5.jpeg)
 
 #### Lynx
 
-![lynx test 1](wiki/./-images/lynx1.png)
-![lynx test 2](wiki/./-images/lynx2.png)
-![lynx test 3](wiki/./-images/lynx3.png)
-![lynx test 4](wiki/./-images/lynx4.png)
+![lynx test 1](wiki/./images/lynx1.png)
+![lynx test 2](wiki/./images/lynx2.png)
+![lynx test 3](wiki/./images/lynx3.png)
+![lynx test 4](wiki/./images/lynx4.png)
 
 #### Flow
 
-![flow test 1](wiki/./-images/flow1.png)
-![flow test 2](wiki/./-images/flow2.png)
-![flow test 3](wiki/./-images/flow3.png)
+![flow test 1](wiki/./images/flow1.png)
+![flow test 2](wiki/./images/flow2.png)
+![flow test 3](wiki/./images/flow3.png)
 
