@@ -13,9 +13,21 @@ Het formulier dat ik heb gemaakt moest voldoen aan een aantal criteria en zo goe
 - Zorg ervoor dat de gebruiker niet teveel formuliervelden in 1 keer ziet.
 - Validatie: Zorg ervoor dat het formulier compleet wordt ingevuld. Geef duidelijke foutmeldingen. Bedenk zelf wanneer en hoe de validatie zal plaatsvinden.
 - Als ik de enquete niet afkrijg, wil ik later weer verder gaan met waar ik ben gebleven.
-- Duidelijke interface waarmee gebruiker terug kan naar vorige vragen. (En misschien ook om een vraag over te slaan?)
+- Duidelijke interface waarmee gebruiker terug kan naar vorige vragen.
 - Duidelijke interface die aangeeft waar je bent in het formulier
 - Je mag geen zichtbare radio buttons gebruiken
 - Het formulier moet een light mode en dark mode hebben.
+
+### Niet teveel formuliervelden
+
+### Validatie van velden
+
+### Local storage
+
+### Interface
+
+### Radio buttons
+
+### Lightmode en darkmode
 
 
