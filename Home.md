@@ -113,54 +113,55 @@ Door dit in mijn html te plaatsen zorg ik ervoor dat de browser naar de default 
 
 #### Chrome
 
-![Chrome test 1](wiki/./images/chrome1.png)
-![Chrome test 2](wiki/./images/chrome2.png)
-![Chrome test 3](wiki/./images/chrome3.png)
-![Chrome test 4](wiki/./images/chrome4.png)
-![Chrome test 5](wiki/./images/chrome5.png)
+<img src="wiki/./images/chrome1.png" alt="Chrome test 1" width="300"/>
+<img src="wiki/./images/chrome2.png" alt="Chrome test 2" width="300"/>
+<img src="wiki/./images/chrome3.png" alt="Chrome test 3" width="300"/>
+<img src="wiki/./images/chrome4.png" alt="Chrome test 4" width="300"/>
+<img src="wiki/./images/chrome5.png" alt="Chrome test 5" width="300"/>
+
 
 #### Safari
 
-![Safari test 1](wiki/./images/safari1.png)
-![Safari test 2](wiki/./images/safari2.png)
-![Safari test 3](wiki/./images/safari3.png)
-![Safari test 4](wiki/./images/safari4.png)
-![Safari test 5](wiki/./images/safari5.png)
+<img src="wiki/./images/safari1.png" alt="Safari test 1" width="300"/>
+<img src="wiki/./images/safari2.png" alt="Safari test 2" width="300"/>
+<img src="wiki/./images/safari3.png" alt="Safari test 3" width="300"/>
+<img src="wiki/./images/safari4.png" alt="Safari test 4" width="300"/>
+<img src="wiki/./images/safari5.png" alt="Safari test 5" width="300"/>
 
 #### Firefox
 
-![Firefox test 1](wiki/./images/firefox1.png)
-![Firefox test 2](wiki/./images/firefox2.png)
-![Firefox test 3](wiki/./images/firefox3.png)
-![Firefox test 4](wiki/./images/firefox4.png)
-![Firefox test 5](wiki/./images/firefox5.png)
+<img src="wiki/./images/firefox1.png" alt="Firefox test 1" width="300"/>
+<img src="wiki/./images/firefox2.png" alt="Firefox test 2" width="300"/>
+<img src="wiki/./images/firefox3.png" alt="Firefox test 3" width="300"/>
+<img src="wiki/./images/firefox4.png" alt="Firefox test 4" width="300"/>
+<img src="wiki/./images/firefox5.png" alt="Firefox test 5" width="300"/>
 
 #### iOS
 
-![ios test 1](wiki/./images/ios1.jpeg)
-![ios test 2](wiki/./images/ios2.jpeg)
-![ios test 3](wiki/./images/ios3.jpeg)
-![ios test 4](wiki/./images/ios4.jpeg)
-![ios test 5](wiki/./images/ios5.jpeg)
+<img src="wiki/./images/ios1.jpeg" alt="ios test 1" width="300"/>
+<img src="wiki/./images/ios2.jpeg" alt="ios test 2" width="300"/>
+<img src="wiki/./images/ios3.jpeg" alt="ios test 3" width="300"/>
+<img src="wiki/./images/ios4.jpeg" alt="ios test 4" width="300"/>
+<img src="wiki/./images/ios5.jpeg" alt="ios test 5" width="300"/>
 
 #### Android
 
-![android test 1](wiki/./images/android1.jpeg)
-![android test 2](wiki/./images/android2.jpeg)
-![android test 3](wiki/./images/android3.jpeg)
-![android test 4](wiki/./images/android4.jpeg)
-![android test 5](wiki/./images/android5.jpeg)
+<img src="wiki/./images/android1.jpeg" alt="android test 1" width="300"/>
+<img src="wiki/./images/android2.jpeg" alt="android test 2" width="300"/>
+<img src="wiki/./images/android3.jpeg" alt="android test 3" width="300"/>
+<img src="wiki/./images/android4.jpeg" alt="android test 4" width="300"/>
+<img src="wiki/./images/android5.jpeg" alt="android test 5" width="300"/>
 
 #### Lynx
 
-![lynx test 1](wiki/./images/lynx1.png)
-![lynx test 2](wiki/./images/lynx2.png)
-![lynx test 3](wiki/./images/lynx3.png)
-![lynx test 4](wiki/./images/lynx4.png)
+<img src="wiki/./images/lynx1.png" alt="lynx test 1" width="300"/>
+<img src="wiki/./images/lynx2.png" alt="lynx test 2" width="300"/>
+<img src="wiki/./images/lynx3.png" alt="lynx test 3" width="300"/>
+<img src="wiki/./images/lynx4.png" alt="lynx test 4" width="300"/>
 
 #### Flow
 
-![flow test 1](wiki/./images/flow1.png)
-![flow test 2](wiki/./images/flow2.png)
-![flow test 3](wiki/./images/flow3.png)
+<img src="wiki/./images/flow1.png" alt="flow test 1" width="300"/>
+<img src="wiki/./images/flow2.png" alt="flow test 2" width="300"/>
+<img src="wiki/./images/flow3.png" alt="flow test 3" width="300"/>
 
