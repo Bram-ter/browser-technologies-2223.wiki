@@ -28,7 +28,25 @@ Het formulier dat ik heb gemaakt moest voldoen aan een aantal criteria en zo goe
 
 ### Radio buttons
 
+De beste manier om de score aan te geven leek mij eerst het handigst met een `<input type="number">`. Ik ga hier dieper over in in week 2. Om tot een conclusie te komen heb ik deze toch veranderd naar radio buttons. 
+
+```css
+input[type="radio"] {
+    position: absolute;
+    appearance: none;
+    opacity: 0;
+}
+```
+
 ### Lightmode en darkmode
+
+Een van de requirements was dat je website moet werken in dark en light mode. Normaal zou je meteen denken aan de css properties daarvoor. Hierbij moet je alleen wel nadenken of oudere browsers dit ook ondersteunen. Daarom heb ik erover nagedacht of er een oude manier was om dit op te lossen en die is er. 
+
+```html
+<meta name="color-scheme" content="dark light">
+```
+
+Door dit in mijn html te plaatsen zorg ik ervoor dat de browser naar de default color scheme van de gebruiker kijkt en de website op basis daarvan aanpast.
 
 ## Browsertests
 
