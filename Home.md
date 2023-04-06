@@ -111,7 +111,7 @@ Door dit in mijn html te plaatsen zorg ik ervoor dat de browser naar de default 
 
 ## Browsertests
 
-#### Chrome
+### Chrome
 
 <img src="wiki/./images/chrome1.png" alt="Chrome test 1" width="800"/>
 <img src="wiki/./images/chrome2.png" alt="Chrome test 2" width="800"/>
@@ -119,8 +119,9 @@ Door dit in mijn html te plaatsen zorg ik ervoor dat de browser naar de default 
 <img src="wiki/./images/chrome4.png" alt="Chrome test 4" width="800"/>
 <img src="wiki/./images/chrome5.png" alt="Chrome test 5" width="800"/>
 
+Chrome is de browser waar ik in begon dus ik heb hier geen aparte dingen in kunnen vinden.
 
-#### Safari
+### Safari
 
 <img src="wiki/./images/safari1.png" alt="Safari test 1" width="800"/>
 <img src="wiki/./images/safari2.png" alt="Safari test 2" width="800"/>
@@ -128,7 +129,9 @@ Door dit in mijn html te plaatsen zorg ik ervoor dat de browser naar de default 
 <img src="wiki/./images/safari4.png" alt="Safari test 4" width="800"/>
 <img src="wiki/./images/safari5.png" alt="Safari test 5" width="800"/>
 
-#### Firefox
+Ook was Safari een browser waar ik niet echt rare dingen in kon vinden. Wel was de ingevulde balk die grijs was bij Chrome hier opeens geel dus ik denk dat dan browser default styling is.
+
+### Firefox
 
 <img src="wiki/./images/firefox1.png" alt="Firefox test 1" width="800"/>
 <img src="wiki/./images/firefox2.png" alt="Firefox test 2" width="800"/>
@@ -136,7 +139,9 @@ Door dit in mijn html te plaatsen zorg ik ervoor dat de browser naar de default 
 <img src="wiki/./images/firefox4.png" alt="Firefox test 4" width="800"/>
 <img src="wiki/./images/firefox5.png" alt="Firefox test 5" width="800"/>
 
-#### iOS
+Bij Firefox is alles ook soepeltjes gegaan met dezelfde uitkomst als bij Safari en Chrome. De grijze en gele balk is hier juist niet aanwezig.
+
+### iOS
 
 <img src="wiki/./images/ios1.jpeg" alt="ios test 1" width="300"/>
 <img src="wiki/./images/ios2.jpeg" alt="ios test 2" width="300"/>
@@ -144,7 +149,9 @@ Door dit in mijn html te plaatsen zorg ik ervoor dat de browser naar de default 
 <img src="wiki/./images/ios4.jpeg" alt="ios test 4" width="300"/>
 <img src="wiki/./images/ios5.jpeg" alt="ios test 5" width="300"/>
 
-#### Android
+iOS heeft dezelfde uitkomst als safari. Niet echt browser of device foutjes, maar misschien reponsive foutjes van mij.
+
+### Android
 
 <img src="wiki/./images/android1.jpeg" alt="android test 1" width="300"/>
 <img src="wiki/./images/android2.jpeg" alt="android test 2" width="300"/>
@@ -152,16 +159,29 @@ Door dit in mijn html te plaatsen zorg ik ervoor dat de browser naar de default 
 <img src="wiki/./images/android4.jpeg" alt="android test 4" width="300"/>
 <img src="wiki/./images/android5.jpeg" alt="android test 5" width="300"/>
 
-#### Lynx
+En ook hetzelfde weer met Android als met Chrome. Opvallend wel was het verschil van active element vergeleken met Safari, de `:focus-visible` was in Safari dan niet heel goed zichtbaar.
+
+### Lynx
 
 <img src="wiki/./images/lynx1.png" alt="lynx test 1" width="800"/>
 <img src="wiki/./images/lynx2.png" alt="lynx test 2" width="800"/>
 <img src="wiki/./images/lynx3.png" alt="lynx test 3" width="800"/>
 <img src="wiki/./images/lynx4.png" alt="lynx test 4" width="800"/>
 
-#### Flow
+Heel grappig om een keer een terminal only browser te gebruiken. Het viel me op dat required niet werkt in deze browser en het daarom aan de gebruiker is om het formulier goed in te vullen. Ook onzichtbare input velden werken niet meer maar zijn ze nog wel aangevuld met de value die ik heb gegegeven. Kortom dus niks mis mee, het is gewoon stom van je als je zelf aan de al ingevulde data gaat zitten.
+
+### Flow
 
 <img src="wiki/./images/flow1.png" alt="flow test 1" width="800"/>
 <img src="wiki/./images/flow2.png" alt="flow test 2" width="800"/>
 <img src="wiki/./images/flow3.png" alt="flow test 3" width="800"/>
 
+Ik heb voor de extra ook deze browser getest. Dit werkte alleen niet helemaal naar behoren. Ik weet nog steeds niet precies waarom maar de paginering is kapot en dat komt denk ik omdat `querySelectorAll` niet word ondersteund. Een ander probleem was dat de nummers weg waren voor de `ol` elementen in mijn navigering. Ik heb hiervoor het volgende gebruikt:
+
+```css
+ol {
+list-style-position: inside;
+}
+```
+
+Dit deed precies wat ik wilde hebben, alleen is het niet ondersteund in alle browsers helaas en daarom is de browser waar het in kapot gaat. Omdat ik deze browser redelijk laat had getest, kon ik hier helaas geen oplossingen voor implementeren.
