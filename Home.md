@@ -113,28 +113,28 @@ Door dit in mijn html te plaatsen zorg ik ervoor dat de browser naar de default 
 
 #### Chrome
 
-<img src="wiki/./images/chrome1.png" alt="Chrome test 1" width="300"/>
-<img src="wiki/./images/chrome2.png" alt="Chrome test 2" width="300"/>
-<img src="wiki/./images/chrome3.png" alt="Chrome test 3" width="300"/>
-<img src="wiki/./images/chrome4.png" alt="Chrome test 4" width="300"/>
-<img src="wiki/./images/chrome5.png" alt="Chrome test 5" width="300"/>
+<img src="wiki/./images/chrome1.png" alt="Chrome test 1" width="500"/>
+<img src="wiki/./images/chrome2.png" alt="Chrome test 2" width="500"/>
+<img src="wiki/./images/chrome3.png" alt="Chrome test 3" width="500"/>
+<img src="wiki/./images/chrome4.png" alt="Chrome test 4" width="500"/>
+<img src="wiki/./images/chrome5.png" alt="Chrome test 5" width="500"/>
 
 
 #### Safari
 
-<img src="wiki/./images/safari1.png" alt="Safari test 1" width="300"/>
-<img src="wiki/./images/safari2.png" alt="Safari test 2" width="300"/>
-<img src="wiki/./images/safari3.png" alt="Safari test 3" width="300"/>
-<img src="wiki/./images/safari4.png" alt="Safari test 4" width="300"/>
-<img src="wiki/./images/safari5.png" alt="Safari test 5" width="300"/>
+<img src="wiki/./images/safari1.png" alt="Safari test 1" width="500"/>
+<img src="wiki/./images/safari2.png" alt="Safari test 2" width="500"/>
+<img src="wiki/./images/safari3.png" alt="Safari test 3" width="500"/>
+<img src="wiki/./images/safari4.png" alt="Safari test 4" width="500"/>
+<img src="wiki/./images/safari5.png" alt="Safari test 5" width="500"/>
 
 #### Firefox
 
-<img src="wiki/./images/firefox1.png" alt="Firefox test 1" width="300"/>
-<img src="wiki/./images/firefox2.png" alt="Firefox test 2" width="300"/>
-<img src="wiki/./images/firefox3.png" alt="Firefox test 3" width="300"/>
-<img src="wiki/./images/firefox4.png" alt="Firefox test 4" width="300"/>
-<img src="wiki/./images/firefox5.png" alt="Firefox test 5" width="300"/>
+<img src="wiki/./images/firefox1.png" alt="Firefox test 1" width="500"/>
+<img src="wiki/./images/firefox2.png" alt="Firefox test 2" width="500"/>
+<img src="wiki/./images/firefox3.png" alt="Firefox test 3" width="500"/>
+<img src="wiki/./images/firefox4.png" alt="Firefox test 4" width="500"/>
+<img src="wiki/./images/firefox5.png" alt="Firefox test 5" width="500"/>
 
 #### iOS
 
@@ -154,14 +154,14 @@ Door dit in mijn html te plaatsen zorg ik ervoor dat de browser naar de default 
 
 #### Lynx
 
-<img src="wiki/./images/lynx1.png" alt="lynx test 1" width="300"/>
-<img src="wiki/./images/lynx2.png" alt="lynx test 2" width="300"/>
-<img src="wiki/./images/lynx3.png" alt="lynx test 3" width="300"/>
-<img src="wiki/./images/lynx4.png" alt="lynx test 4" width="300"/>
+<img src="wiki/./images/lynx1.png" alt="lynx test 1" width="500"/>
+<img src="wiki/./images/lynx2.png" alt="lynx test 2" width="500"/>
+<img src="wiki/./images/lynx3.png" alt="lynx test 3" width="500"/>
+<img src="wiki/./images/lynx4.png" alt="lynx test 4" width="500"/>
 
 #### Flow
 
-<img src="wiki/./images/flow1.png" alt="flow test 1" width="300"/>
-<img src="wiki/./images/flow2.png" alt="flow test 2" width="300"/>
-<img src="wiki/./images/flow3.png" alt="flow test 3" width="300"/>
+<img src="wiki/./images/flow1.png" alt="flow test 1" width="500"/>
+<img src="wiki/./images/flow2.png" alt="flow test 2" width="500"/>
+<img src="wiki/./images/flow3.png" alt="flow test 3" width="500"/>
 
