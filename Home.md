@@ -20,15 +20,74 @@ Het formulier dat ik heb gemaakt moest voldoen aan een aantal criteria en zo goe
 
 ### Niet teveel formuliervelden
 
+De eerste eis die werd getroffen was dat er niet teveel op het scherm te zien moest zijn. Dit heb ik opgelost door met Javascript een fieldset per keer te laten zien. In <a href="https://github.com/Bram-ter/browser-technologies-2223/wiki/Week-2">Week 2</a> ga ik hier dieper op in.
+
 ### Validatie van velden
+
+Om de gebruiker te helpen heb ik velden aangemaakt die ervoor zouden zorgen dat bij een invalid veld er niet zo maar zou komen te staan "Hey, je hebt het fout" maar een helpende tekst waarbij word vertelt wat er gedaan zou moeten worden om hem valid te maken. Dit veld is van nature een normale span die zichtbaar word als de input invalid is.
+
+```css
+body section form fieldset:first-of-type label input:invalid + span {
+    display: inline-block;
+    color: var(--alert-color);
+}
+```
+
+Alleen zorgt dit ervoor dat de span altijd visible is, zelfs als de gebruiker het veld focused omdat hij dan technisch gezien altijd invalid is. Dat heb ik opgelost door het volgende: 
+
+```css
+body section form fieldset:first-of-type label[for="name"] input:placeholder-shown:invalid + span,
+body section form fieldset:first-of-type label[for="studentnumber"] input:placeholder-shown:invalid + span,
+body section form fieldset:first-of-type label[for="email"] input:placeholder-shown:invalid + span {
+    display: none;
+}
+```
 
 ### Local storage
 
-### Interface
+De data van de gebruiker moet ook lokaal opgeslagen worden als hij de pagina verlaat. Dit heb ik gedaan met de lcoal storage. Ik ga hier dieper op in <a href="https://github.com/Bram-ter/browser-technologies-2223/wiki/Week-3">Week 3</a>.
+
+### Feature detection
+
+Ook heb ik in mijn code iets gedaan aan feature detection. Dt heb ik gedaan op basis van de `@supports` tag. Ik gebruik `display: flex`, `has()` en `dvh` in mijn code. Dit zijn redelijk nieuwe features en worden dus nog niet ondersteund door alle browsers. Daarom check ik eerst of deze worden gesupport door de browser.
+
+```css
+@supports not (height: 100dvh) {
+    body {
+        height: 100vh;
+    }
+}
+
+@supports selector(:has(*)) {
+    label:has(input[type="radio"]:checked + span) {
+        animation-duration: .3s;
+        animation-name: coinSpin;
+        animation-iteration-count: 1;
+    }
+    input[type="radio"]:checked + span {
+        animation-name: none;
+    }
+}
+
+@supports (display: flex) {
+    fieldset {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+    fieldset:first-of-type label {
+        display: flex;
+        flex-direction: column;
+    }
+    .wrapper {
+        display: flex;
+    }
+}
+```
 
 ### Radio buttons
 
-De beste manier om de score aan te geven leek mij eerst het handigst met een `<input type="number">`. Ik ga hier dieper over in in week 2. Om tot een conclusie te komen heb ik deze toch veranderd naar radio buttons. 
+De beste manier om de score aan te geven leek mij eerst het handigst met een `<input type="number">`. Ik ga hier dieper over in in <a href="https://github.com/Bram-ter/browser-technologies-2223/wiki/Week-2">Week 2</a>. Om tot een conclusie te komen heb ik deze toch veranderd naar radio buttons. En het volgende op gevonden:
 
 ```css
 input[type="radio"] {
@@ -37,6 +96,8 @@ input[type="radio"] {
     opacity: 0;
 }
 ```
+
+Ik heb een label met daarin een input en een span. De span is het nummer van het blokje en de label is het blokje zelf. Hierbij is de button van de input niet meer nodig en heb ik hem verstopt met het bovenstaande.
 
 ### Lightmode en darkmode
 
